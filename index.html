@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quantum Real Estate | MVP-0 Infographic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="page-wrapper">
+        <nav class="top-nav" aria-label="Primary">
+            <a href="#vision">Vision</a>
+            <a href="#features">Flow</a>
+            <a href="#core-features">Features</a>
+            <a href="#screens">Screens</a>
+            <a href="#metrics">Metrics</a>
+            <a href="#tech-stack">Stack</a>
+            <a href="#roadmap">Roadmap</a>
+            <button type="button" id="openDocsBtn" aria-haspopup="dialog" aria-controls="docsModal">Docs</button>
+            <button type="button" id="modeToggle" class="mode-toggle" aria-pressed="false" title="Toggle dark mode">🌙</button>
+        </nav>
+        <header class="site-header anim-init anim-fade-up">
+            <h1 class="site-title">Quantum Real Estate</h1>
+            <p class="site-subtitle">An Infographic Overview for the MVP-0 Launch</p>
+        </header>
+        <main class="main-content">
+            <section id="vision" class="section anim-init anim-fade-up">
+                <h2 class="section-title">Project Vision &amp; Goals</h2>
+                <p class="lead centered narrow">Quantum Real Estate aims to revolutionize property transactions by creating a secure, transparent, and direct link between property owners and seekers. The Minimum Viable Product (MVP) focuses on validating the core user journey while building a scalable foundation for future innovation in AI and Web3.</p>
+                <div class="goals-grid">
+                    <div class="goal-card goal-gold anim-init anim-scale-in anim-delay-1"><h3>Direct Transactions</h3><p>Enable verified users to list, discover, and initiate property agreements without intermediaries.</p></div>
+                    <div class="goal-card goal-purple anim-init anim-scale-in anim-delay-2"><h3>Trusted UX</h3><p>Establish an intuitive and reliable user experience to drive platform adoption and user confidence.</p></div>
+                    <div class="goal-card goal-magenta anim-init anim-scale-in anim-delay-3"><h3>Future-Proof Architecture</h3><p>Design a scalable system ready for AI-driven features and Web3 blockchain integrations.</p></div>
+                </div>
+            </section>
+            <section id="features" class="section anim-init anim-fade-up">
+                <h2 class="section-title">MVP-0 Core User Flow</h2>
+                <p class="lead centered narrow">The initial product release concentrates on the essential features that allow a user to seamlessly navigate from onboarding to a finalized agreement. This streamlined process ensures we can test and validate the primary value proposition.</p>
+                <div class="flow-steps">
+                    <div class="flow-group anim-init anim-fade-up anim-delay-1"><div class="flow-step bg-blue">Onboarding &amp; Verification</div><span class="arrow-vertical">&darr;</span><span class="arrow-horizontal text-purple">&rarr;</span></div>
+                    <div class="flow-group anim-init anim-fade-up anim-delay-2"><div class="flow-step bg-purple">List &amp; Discover Properties</div><span class="arrow-vertical">&darr;</span><span class="arrow-horizontal text-magenta">&rarr;</span></div>
+                    <div class="flow-group anim-init anim-fade-up anim-delay-3"><div class="flow-step bg-magenta">Direct Messaging &amp; Chat</div><span class="arrow-vertical">&darr;</span><span class="arrow-horizontal text-orange">&rarr;</span></div>
+                    <div class="flow-group anim-init anim-fade-up anim-delay-4"><div class="flow-step bg-orange">Digital Agreements &amp; Signing</div><span class="arrow-vertical">&darr;</span><span class="arrow-horizontal text-gold">&rarr;</span></div>
+                    <div class="flow-step bg-gold final anim-init anim-scale-in anim-delay-5">Transactions Completed</div>
+                </div>
+            </section>
+            <section id="core-features" class="section anim-init anim-fade-up">
+                <h2 class="section-title">Core Features at a Glance</h2>
+                <p class="lead centered narrow">The platform's features are designed to support a seamless user experience, from initial verification to the final agreement. They are categorized to address the needs of different user types and to support platform administration.</p>
+                <div class="two-col">
+                    <div class="feature-breakdown anim-init anim-slide-left">
+                        <h3 class="subheading purple">Functional Breakdown</h3>
+                        <ul class="feature-list">
+                            <li><strong>User Features:</strong> Verification (KYC-light), Property Listings (CRUD), Search &amp; Discovery, In-App Messaging, Digital Agreements &amp; Signing, Basic Payments, Profile &amp; Dashboard.</li>
+                            <li><strong>Admin Features:</strong> User Verification Management, Fraudulent Listing Removal, Dispute Management.</li>
+                            <li><strong>Future Enhancements (AI):</strong> Recommendations, Fraud Detection, Chat Assistant.</li>
+                            <li><strong>Future Enhancements (Web3):</strong> Blockchain Agreements, Tokenized Ownership, Smart Contract Escrow.</li>
+                            <li><strong>Reference Docs:</strong> <button class="inline-link" data-doc="personas.md">Personas</button> • <button class="inline-link" data-doc="journey-map.md">Journey Map</button> • <button class="inline-link" data-doc="user-stories.md">User Stories</button></li>
+                        </ul>
+                    </div>
+                    <div class="chart-wrapper anim-init anim-slide-right">
+                        <h3 class="subheading purple">Feature Categories (MVP-0 &amp; Beyond)</h3>
+                        <div class="chart-container tall"><canvas id="featuresChart"></canvas></div>
+                    </div>
+                </div>
+            </section>
+            <section id="screens" class="section anim-init anim-fade-up">
+                <h2 class="section-title">Key MVP-0 Screens</h2>
+                <p class="lead centered narrow">The following screens are central to the user experience and will be developed for the initial MVP launch. The scrollable view allows for a quick overview of the key interfaces for users and administrators.</p>
+                <div class="scroll-cards" tabindex="0" aria-label="Key screen previews">
+                    <div class="screen-card bg-blue anim-init anim-scale-in anim-delay-1"><div><span class="emoji">🏠</span><h3>Landing Page</h3></div><p>The entry point for all users, providing a high-level overview of the platform's value proposition and guiding users toward key actions like searching or signing up.</p></div>
+                    <div class="screen-card bg-purple anim-init anim-scale-in anim-delay-2"><div><span class="emoji">🔑</span><h3>Auth Pages</h3></div><p>User authentication flow, including sign-up, login, and password reset. This is the first step in the user journey for new and returning users.</p></div>
+                    <div class="screen-card bg-magenta anim-init anim-scale-in anim-delay-3"><div><span class="emoji">📊</span><h3>Dashboard</h3></div><p>Central hub for users to manage listings, track active deals, and view important notifications and agreements.</p></div>
+                    <div class="screen-card bg-orange anim-init anim-scale-in anim-delay-4"><div><span class="emoji">📋</span><h3>Property Listings</h3></div><p>The primary interface for seekers to browse and filter properties. It will feature a clean, card-based layout.</p></div>
+                    <div class="screen-card bg-gold anim-init anim-scale-in anim-delay-5"><div><span class="emoji">🔍</span><h3>Property Details</h3></div><p>A dedicated screen showing comprehensive information for a single property, including images, description, and owner profile.</p></div>
+                    <div class="screen-card bg-blue anim-init anim-scale-in anim-delay-3"><div><span class="emoji">✍️</span><h3>Agreements</h3></div><p>A screen that allows users to view, sign, and manage digital agreements for a property transaction.</p></div>
+                    <div class="screen-card bg-purple anim-init anim-scale-in anim-delay-4"><div><span class="emoji">💳</span><h3>Payment Screen</h3></div><p>The interface for seekers to securely make payments, deposits, or pay for full transactions on the platform.</p></div>
+                </div>
+            </section>
+            <section id="metrics" class="section anim-init anim-fade-up">
+                <h2 class="section-title">Measuring Success: MVP-0 KPIs</h2>
+                <p class="lead centered narrow">To gauge the effectiveness and adoption of the MVP, we will track several key performance indicators. These metrics focus on user activation, platform engagement, and the overall health of the marketplace.</p>
+                <div class="two-col">
+                    <div class="chart-wrapper anim-init anim-slide-left"><h3 class="subheading purple">User Journey &amp; Platform Health</h3><div class="chart-container tall"><canvas id="kpiChart"></canvas></div></div>
+                    <div class="chart-wrapper anim-init anim-slide-right"><h3 class="subheading purple">Core Transaction Funnel</h3><div class="chart-container tall"><canvas id="funnelChart"></canvas></div></div>
+                </div>
+            </section>
+            <section id="tech-stack" class="section anim-init anim-fade-up">
+                <h2 class="section-title">Proposed Technology Stack</h2>
+                <p class="lead centered narrow">The technology stack is chosen for scalability, developer experience, and its ability to support our future roadmap. We are leveraging modern, robust frameworks and services to build a high-quality product.</p>
+                <div class="stack-grid">
+                    <div class="stack-card border-blue anim-init anim-fade-up anim-delay-1"><h3 class="stack-title text-blue">Frontend</h3><p>Next.js (React)</p><p>Tailwind CSS</p><p>ShadCN</p></div>
+                    <div class="stack-card border-purple anim-init anim-fade-up anim-delay-2"><h3 class="stack-title text-purple">Backend</h3><p>Node.js (NestJS)</p><p>REST API</p></div>
+                    <div class="stack-card border-magenta anim-init anim-fade-up anim-delay-3"><h3 class="stack-title text-magenta">Database &amp; Storage</h3><p>PostgreSQL</p><p>ElasticSearch</p><p>AWS S3</p></div>
+                    <div class="stack-card border-orange anim-init anim-fade-up anim-delay-4"><h3 class="stack-title text-orange">Services</h3><p>Firebase (Messaging)</p><p>Auth0 / Cognito</p><p>Stripe / Paystack</p></div>
+                </div>
+                                <div class="er-diagram anim-init anim-fade-up" aria-label="Simplified domain model diagram">
+<svg role="img" aria-label="Domain Model" viewBox="0 0 760 320" xmlns="http://www.w3.org/2000/svg">
+    <style>
+        .bx { fill: var(--color-bg-alt); stroke: var(--color-border); stroke-width:1.4; rx:8; }
+        .hl { stroke: var(--color-blue); stroke-width:2.2; marker-end:url(#arrow); }
+        text { font: 12px 'Inter', sans-serif; fill: var(--color-text); }
+        .title { font-weight:700; font-size:13px; }
+    </style>
+    <defs><marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="var(--color-blue)"/></marker></defs>
+    <rect class="bx" x="30" y="30" width="140" height="70" />
+    <text x="100" y="52" text-anchor="middle" class="title">User</text>
+    <text x="40" y="70">id</text><text x="40" y="86">role</text>
+    <rect class="bx" x="300" y="30" width="160" height="90" />
+    <text x="380" y="52" text-anchor="middle" class="title">Property</text>
+    <text x="310" y="70">id</text><text x="310" y="86">ownerId</text><text x="310" y="102">status</text>
+    <rect class="bx" x="580" y="30" width="150" height="80" />
+    <text x="655" y="52" text-anchor="middle" class="title">Agreement</text>
+    <text x="590" y="70">id</text><text x="590" y="86">propertyId</text>
+    <rect class="bx" x="180" y="190" width="160" height="90" />
+    <text x="260" y="212" text-anchor="middle" class="title">Message</text>
+    <text x="190" y="230">id</text><text x="190" y="246">conversationId</text>
+    <rect class="bx" x="400" y="190" width="160" height="90" />
+    <text x="480" y="212" text-anchor="middle" class="title">Payment</text>
+    <text x="410" y="230">id</text><text x="410" y="246">agreementId</text>
+    <line class="hl" x1="170" y1="65" x2="300" y2="65" />
+    <line class="hl" x1="460" y1="65" x2="580" y2="65" />
+    <line class="hl" x1="380" y1="120" x2="260" y2="190" />
+    <line class="hl" x1="460" y1="120" x2="480" y2="190" />
+</svg>
+                                </div>
+            </section>
+            <section id="roadmap" class="section anim-init anim-fade-up">
+                <h2 class="section-title">Product Roadmap</h2>
+                <p class="lead centered narrow">Our vision extends beyond the initial launch. The roadmap is structured in three key phases, progressively adding advanced functionality and expanding the platform's capabilities into AI and Web3.</p>
+                <div class="timeline">
+                    <div class="timeline-line"></div>
+                    <div class="timeline-items">
+                        <div class="timeline-item anim-init anim-fade-up" onclick="toggleSprints()">
+                            <div class="timeline-marker bg-blue">1</div>
+                            <div class="timeline-content">
+                                <div class="timeline-heading"><h3 class="phase-title text-blue">MVP-0 (3-4 Months)</h3><span id="chevron" class="chevron">▼</span></div>
+                                <p>Launch core functionalities: user verification, property listings, search, direct messaging, and basic digital agreements. The primary goal is to validate the core business model.</p>
+                                <div id="mvp0-sprints" class="collapse">
+                                    <ul class="feature-list tight">
+                                        <li><strong>Sprint 1:</strong> User Onboarding &amp; Verification (Email/Phone, KYC Light).</li>
+                                        <li><strong>Sprint 2:</strong> Property Listings &amp; Discovery (Create/Edit listings, Search filters).</li>
+                                        <li><strong>Sprint 3:</strong> Direct Messaging &amp; Agreements (In-app chat, Digital templates).</li>
+                                        <li><strong>Sprint 4:</strong> Basic Payments &amp; Admin Controls (Mock-wallet, Verification panel).</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="timeline-item anim-init anim-fade-up anim-delay-2"><div class="timeline-marker bg-purple">2</div><div class="timeline-content"><h3 class="phase-title text-purple">MVP-1 (6-8 Months)</h3><p>Introduce secure escrow payments, enhance user verification with improved KYC, and roll out initial AI-powered property recommendations to improve user experience.</p></div></div>
+                        <div class="timeline-item anim-init anim-fade-up anim-delay-3"><div class="timeline-marker bg-magenta">3</div><div class="timeline-content"><h3 class="phase-title text-magenta">MVP-2 (12+ Months)</h3><p>Integrate Web3 technologies like smart contracts for trustless escrow, deploy advanced AI for fraud detection, and begin international expansion.</p></div></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer"><p>&copy; 2025 Quantum Real Estate. All Rights Reserved.</p></footer>
+    </div>
+    <div id="docsModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="docsTitle">
+        <div class="modal" tabindex="-1">
+            <button class="modal-close" aria-label="Close documentation" id="closeDocsBtn">×</button>
+            <div id="docContent" class="md-content" data-current=""></div>
+        </div>
+    </div>
+    <script>
+        const wrapLabel = (label, maxLength = 16) => { if (label.length <= maxLength) return label; const words = label.split(' '); const lines = []; let cur=''; for (const w of words){ if ((cur + w).length > maxLength){ lines.push(cur.trim()); cur=''; } cur += w + ' '; } lines.push(cur.trim()); return lines; };
+        const tooltipTitleCallback = (items) => { const item = items[0]; const label = item.chart.data.labels[item.dataIndex]; return Array.isArray(label)? label.join(' ') : label; };
+        const colors = { blue:'#003f5c', purple:'#58508d', magenta:'#bc5090', orange:'#ff6361', gold:'#f9a825' };
+        const kpiData = { labels:[wrapLabel('User Activation Rate'), wrapLabel('Avg. Views per Session'), wrapLabel('Properties Listed'), wrapLabel('Fraudulent Listing Rate')], datasets:[{ label:'Target Metric (Normalized)', data:[75,85,90,95], backgroundColor:[colors.blue, colors.purple, colors.magenta, colors.orange], borderColor:'#fff', borderWidth:2 }] };
+        new Chart(document.getElementById('kpiChart'), { type:'doughnut', data:kpiData, options:{ responsive:true, maintainAspectRatio:false, plugins:{ legend:{ position:'bottom' }, tooltip:{ callbacks:{ title:tooltipTitleCallback } } } } });
+        const funnelData = { labels:[wrapLabel('New Users Verified'), wrapLabel('Properties Viewed'), wrapLabel('Messages Sent'), wrapLabel('Agreements Initiated'), wrapLabel('Transactions Completed')], datasets:[{ label:'User Conversion', data:[100,65,30,15,8], backgroundColor:[colors.blue, colors.purple, colors.magenta, colors.orange, colors.gold], borderColor:'#fff', borderWidth:2 }] };
+        new Chart(document.getElementById('funnelChart'), { type:'bar', data:funnelData, options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, plugins:{ legend:{ display:false }, tooltip:{ callbacks:{ title:tooltipTitleCallback } } }, scales:{ x:{ beginAtZero:true, ticks:{ callback:(v)=> v + '%' } } } } });
+        const featuresData = { labels:[wrapLabel('Core User Features'), wrapLabel('Admin Features'), wrapLabel('Future AI/ML Integrations'), wrapLabel('Future Web3 Integrations')], datasets:[{ label:'Number of Features', data:[7,3,3,3], backgroundColor:[colors.blue, colors.purple, colors.magenta, colors.gold], borderColor:'#fff', borderWidth:2 }] };
+        new Chart(document.getElementById('featuresChart'), { type:'bar', data:featuresData, options:{ responsive:true, maintainAspectRatio:false, plugins:{ legend:{ display:false }, tooltip:{ callbacks:{ title:tooltipTitleCallback } } }, scales:{ y:{ beginAtZero:true, ticks:{ stepSize:1 } } } } });
+        function toggleSprints(){ const box=document.getElementById('mvp0-sprints'); const chev=document.getElementById('chevron'); if (box.style.maxHeight){ box.style.maxHeight=null; chev.style.transform='rotate(0deg)'; } else { box.style.maxHeight=box.scrollHeight+'px'; chev.style.transform='rotate(180deg)'; } }
+                async function fetchDoc(file){
+                    const res = await fetch('docs/'+file);
+                    if(!res.ok) throw new Error('Failed to load '+file);
+                    return await res.text();
+                }
+                function openModal(){ modal.classList.add('active'); modal.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; }
+                function closeModal(){ modal.classList.remove('active'); modal.setAttribute('aria-hidden','true'); document.body.style.overflow=''; }
+                function renderMarkdown(md){
+                    // very lightweight markdown to HTML (headings, bold, lists, code fences)
+                    return md
+                        .replace(/^### (.*$)/gim,'<h3>$1</h3>')
+                        .replace(/^## (.*$)/gim,'<h2>$1</h2>')
+                        .replace(/^# (.*$)/gim,'<h1 id="docsTitle">$1</h1>')
+                        .replace(/```([\s\S]*?)```/g,(m,code)=>`<pre><code>${code.replace(/</g,'&lt;')}</code></pre>`)
+                        .replace(/^[-*] (.*$)/gim,'<li>$1</li>')
+                        .replace(/<li>([\s\S]*?)<\/li>\n<li>/g,'<li>$1</li>')
+                        .replace(/\n{2,}/g,'</p><p>')
+                        .replace(/\*\*(.*?)\*\*/g,'<strong>$1</strong>');
+                }
+                const modal = document.getElementById('docsModal');
+                const docContent = document.getElementById('docContent');
+                const modeToggle = document.getElementById('modeToggle');
+                const openDocsBtn = document.getElementById('openDocsBtn');
+                document.addEventListener('DOMContentLoaded',()=>{ 
+                        document.documentElement.classList.remove('no-js');
+                        const storedMode = localStorage.getItem('theme');
+                        if(storedMode==='dark'){ document.documentElement.classList.add('theme-dark'); modeToggle.setAttribute('aria-pressed','true'); }
+                        const box=document.getElementById('mvp0-sprints'); box.style.maxHeight=null; 
+                        const observer = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in-view'); observer.unobserve(e.target); } }); }, { threshold:0.25, rootMargin:'0px 0px -40px 0px' });
+                        document.querySelectorAll('.anim-init').forEach(el=>observer.observe(el));
+                        // inline doc buttons
+                        document.querySelectorAll('[data-doc]').forEach(btn=>{
+                            btn.addEventListener('click', async ()=>{
+                                const file = btn.getAttribute('data-doc');
+                                try { docContent.innerHTML='<p>Loading...</p>'; openModal(); const raw= await fetchDoc(file); docContent.dataset.current=file; docContent.innerHTML=renderMarkdown(raw); }
+                                catch(e){ docContent.innerHTML='<p>Error loading document.</p>'; }
+                            });
+                        });
+                });
+                openDocsBtn.addEventListener('click',()=>{ if(!docContent.dataset.current){ docContent.innerHTML='<p>Select a document from the infographic links or paste a filename.</p>'; } openModal(); });
+                document.getElementById('closeDocsBtn').addEventListener('click',closeModal);
+                modal.addEventListener('click',e=>{ if(e.target===modal) closeModal(); });
+                document.addEventListener('keydown',e=>{ if(e.key==='Escape' && modal.classList.contains('active')) closeModal(); });
+                modeToggle.addEventListener('click',()=>{ const dark = document.documentElement.classList.toggle('theme-dark'); modeToggle.setAttribute('aria-pressed', dark?'true':'false'); localStorage.setItem('theme', dark?'dark':'light'); });
+    </script>
+</body>
+</html>
